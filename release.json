@@ -1,0 +1,11 @@
+{
+  "version": "3.1.4",
+  "notes": "Latest Siskor Desktop with 5 features",
+  "pub_date": "2025-01-05T12:00:00Z",
+  "platforms": {
+    "windows": {
+      "signature": "BASE64_SIGNATURE_HERE",
+      "url": "https://github.com/siskor/siskor-desktop/releases/download/v3.1.4/update.zip"
+    }
+  }
+}
